@@ -61,7 +61,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🧳 <a href="https://github.com/pperavichhh/Journiqa-Frontend">Journiqa</a> <sub>(team project, unfinished)</sub></h4>
-      <p>A tourism web app (still in development) that helps travelers discover small, local, lesser-known shops and spots. Visitors check in and collect points as they explore, like Pokémon GO for local travel, which helps hidden gems get noticed. I built the front-end.</p>
+      <p>A tourism web app, left unfinished when the team moved on, that helps travelers discover small, local, lesser-known shops and spots. Visitors check in and collect points as they explore, like Pokémon GO for local travel, which helps hidden gems get noticed. I built the front-end.</p>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
       <img src="https://img.shields.io/badge/Front--end-FF6F61?style=flat"/>
       <img src="https://img.shields.io/badge/Gamification-8A2BE2?style=flat"/>
