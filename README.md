@@ -59,7 +59,14 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h4>🧳 <a href="https://github.com/pperavichhh/Journiqa-Frontend">Journiqa</a> <sub>(team project)</sub></h4>
+      <p>A full-service tourism web app that helps travelers discover small, local, lesser-known shops and spots. Visitors check in and collect points as they explore, like Pokémon GO for local travel, which helps hidden gems get noticed. I built the front-end.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Front--end-FF6F61?style=flat"/>
+      <img src="https://img.shields.io/badge/Gamification-8A2BE2?style=flat"/>
+    </td>
+    <td width="50%" valign="top">
       <h4>🌡️ HeatSafe</h4>
       <p>An IoT + AI system that uses a Micro:bit to measure temperature and humidity, assesses heatstroke risk with AI on AIThaiGen, and warns people outdoors via LINE Notify.</p>
       <p><b>🎖️ depa Coding for Better Life, passed the proposal round</b></p>
@@ -78,6 +85,7 @@
 <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 
 **Frameworks & tools**<br/>
 <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=for-the-badge&logo=swift&logoColor=white"/>
