@@ -48,8 +48,9 @@
       <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat&logo=xcode&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h4>👵 Elderly Fall-Risk Detection</h4>
-      <p>A real-time system that tracks body pose with MediaPipe, detects sit-to-stand transitions, extracts features (body angle, head height, ankle offset, movement speed) and estimates fall risk with a logistic regression model. It then sends the average risk plus a snapshot to caregivers via LINE Notify. I owned the whole AI part.</p>
+      <h4>👵 Elderly Fall-Risk Detection <sub>(prototype)</sub></h4>
+      <p>A prototype that tracks body pose with MediaPipe, detects sit-to-stand transitions, and estimates a fall-risk score from body angle, head height, ankle offset and movement speed using a simple logistic regression trained on sample data. Results and a snapshot are sent to caregivers via LINE Notify. I owned the whole AI part.</p>
+      <p>🔭 <b>Next:</b> measure validated clinical tests (30-Second Chair Stand, 5× Sit-to-Stand) automatically from the camera, then compare against real assessment data.</p>
       <p><b>🎖️ Young Scientist Competition (YSC) 2025, selected for the presentation round</b></p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/>
