@@ -5,7 +5,7 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F05138&center=true&vCenter=true&width=700&lines=%F0%9F%8F%86+SSC+2025+Distinguished+Winner;%F0%9F%93%B1+iOS+Developer+(Swift+%26+SwiftUI);%F0%9F%9B%A1%EF%B8%8F+Cybersecurity+%E2%80%A2+Top+5+in+Thailand;%F0%9F%8E%93+CEDT+%40+Chulalongkorn+University" alt="Typing SVG" /></a>
 
 <p>
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=khaijeawmushub@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-khaijeawmushub%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=khaijeawmushub@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-pornchanokpetin%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Facebook-Pornchanok_Pet--in-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
   <a href="https://www.wwdcscholars.com/s/45BEA062-100A-4984-895C-8DE757DCEE90/2025"><img src="https://img.shields.io/badge/WWDC_Scholars-2025-000000?style=for-the-badge&logo=apple&logoColor=white"/></a>
 </p>
