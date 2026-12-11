@@ -17,7 +17,7 @@
 ### About me
 
 - Computer Engineering & Digital Technology (**CEDT**) student, **Chulalongkorn University**
-- I build iOS apps with **Swift** and **SwiftUI**
+- build iOS apps with **Swift** and **SwiftUI**
 - Also interested in **AI**, **IoT** and **Robotics**
 
 ---
