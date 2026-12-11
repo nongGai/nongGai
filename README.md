@@ -67,8 +67,8 @@
     </td>
     <td width="50%" valign="top">
       <h4>HeatSafe</h4>
-      <p>The temperatures and humidities are measured using a Micro:bit, and the artificial intelligence model that is developed based on AIThaiGen predicts the heatstroke risk. If the risk is high, the notification will be sent using LINE Notify. </p>
-      <p><b>depa Coding for Better Life, passed the proposal round</b></p>
+      <p>The temperatures and humidities are measured using a Micro:bit, and the artificial intelligence model that is developed based on AIThaiGen predicts the heatstroke risk. If the risk is high, the notification will be sent using LINE Notify.</p>
+      <p><b>This work has successfully passed the proposal round of depa Coding for Better Life.</b></p>
       <img src="https://img.shields.io/badge/Micro:bit-00ED00?style=flat&logoColor=black"/>
       <img src="https://img.shields.io/badge/IoT-0A66C2?style=flat"/>
       <img src="https://img.shields.io/badge/AI-8A2BE2?style=flat"/>
