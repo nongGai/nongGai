@@ -48,8 +48,8 @@
     </td>
     <td width="50%" valign="top">
       <h4>Elderly Fall-Risk Detection <sub>(prototype)</sub></h4>
-      <p>A prototype that tracks body pose with MediaPipe, detects sit-to-stand transitions, and estimates a fall-risk score from body angle, head height, ankle offset and movement speed using a simple logistic regression trained on sample data. Results and a snapshot are sent to caregivers via LINE Notify. I owned the whole AI part.</p>
-      <p><b>Next:</b> measure validated clinical tests (30-Second Chair Stand, 5× Sit-to-Stand) automatically from the camera, then compare against real assessment data.</p>
+      <p>A prototype that uses MediaPipe to track body pose, detects sit-to-stand transitions and estimates a fall-risk score from body angle, head height, ankle offset and movement speed using a simple logistic regression trained on sample data. The results and a snapshot are sent to the caregivers via LINE Notify. And the whole AI part was mine.</p>
+      <p><b>Next:</b> Then: automatically measure validated clinical tests (30-Second Chair Stand, 5× Sit-to-Stand) from the camera, and compare against real assessment data.</p>
       <p><b>Young Scientist Competition (YSC) 2025, selected for the presentation round</b></p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/>
