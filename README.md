@@ -40,7 +40,8 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/nongGai/CyberGuardian">CyberGuardian</a></h4>
-      <p>An interactive app that teaches cybersecurity through structured lessons and gamification: 4 modules (Introduction, Basic Linux, Web Security, Cryptography), quizzes, a Challenge Mode with real-world scenarios, and a Crypto Mode with real encryption tasks.</p>
+      <p>While working on my cybersecurity skills, I discovered that most learning resources were expensive. That is why I made a free application for it. The course consists of four modules: Introduction, Basic Linux, Web Security, and Cryptography, and there are beginner, intermediate, and advanced courses available. Challenge Mode functions similarly to a CTF. You have to find secret clues, decode actual encrypted text, and input the answer manually, not by choosing from the options. Completing lessons earns you gems that can be used on hints.</p>
+      <p> Designed using SwiftUI, CryptoKit, AVFoundation, and Combine frameworks. </p>
       <p><b>SSC 2025 Distinguished Winner</b><br/><a href="https://www.wwdcscholars.com/s/45BEA062-100A-4984-895C-8DE757DCEE90/2025">View on WWDC Scholars</a></p>
       <img src="https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white"/>
       <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat&logo=swift&logoColor=white"/>
