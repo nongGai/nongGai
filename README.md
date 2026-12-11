@@ -49,7 +49,7 @@
     <td width="50%" valign="top">
       <h4>โคงงานการพัฒนาเครื่องตรวจจับการเคลื่อนไหวของผู้สูงอายุเพื่อประเมินภาวะเสี่ยงต่อการหกล้มด้วย CNNs และ RNNs <sub>(prototype)</sub></h4>
       <p>MediaPipe-based pose tracker identifies transition from sitting position to standing position along with the calculation of fall risk using body angle, head elevation, ankle deviation and speed of transition through logistic regression trained on sample data. Results and image are then transmitted to the caregiver through LINE Notify.</p>
-      <p><b>Next:</b> automatic measurement of clinically-validated tests (30-Second Chair Stand, 5× Sit-to-Stand) from the camera, comparison with real-life assessment results.</p>
+      <p><b>Next: </b> automatic measurement of clinically-validated tests (30-Second Chair Stand, 5× Sit-to-Stand) from the camera, comparison with real-life assessment results.</p>
       <p><b>Young Scientist Competition (YSC) 2025, selected for the presentation round</b></p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/>
