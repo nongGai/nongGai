@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=F05138&height=180&section=header&text=Hi,%20I'm%20Jub&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Pornchanok%20Pet-in&descAlignY=60&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F05138&center=true&vCenter=true&width=700&lines=SSC+2025+Distinguished+Winner;iOS+Developer+(Swift+%26+SwiftUI);Cybersecurity+%E2%80%A2+Top+5+in+Thailand;CEDT+%40+Chulalongkorn+University" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F05138&center=true&vCenter=true&width=700&lines=SSC+2025+Distinguished+Winner;iOS+Developer+(Swift+%26+SwiftUI);CEDT+%40+Chulalongkorn+University" alt="Typing SVG" /></a>
 
 <p>
   <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pornchanokpetin@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-pornchanokpetin%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
