@@ -47,7 +47,7 @@
       <img src="https://img.shields.io/badge/Xcode-147EFB?style=flat&logo=xcode&logoColor=white"/>
     </td>
     <td width="50%" valign="top">
-      <h4>Elderly Fall-Risk Detection <sub>(prototype)</sub></h4>
+      <h4>โคงงานการพัฒนาเครื่องตรวจจับการเคลื่อนไหวของผู้สูงอายุเพื่อประเมินภาวะเสี่ยงต่อการหกล้มด้วย CNNs และ RNNs <sub>(prototype)</sub></h4>
       <p>A prototype that uses MediaPipe to track body pose, detects sit-to-stand transitions and estimates a fall-risk score from body angle, head height, ankle offset and movement speed using a simple logistic regression trained on sample data. The results and a snapshot are sent to the caregivers via LINE Notify. And the whole AI part was mine.</p>
       <p><b>Next:</b> Then: automatically measure validated clinical tests (30-Second Chair Stand, 5× Sit-to-Stand) from the camera, and compare against real assessment data.</p>
       <p><b>Young Scientist Competition (YSC) 2025, selected for the presentation round</b></p>
